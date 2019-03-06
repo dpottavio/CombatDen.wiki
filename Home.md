@@ -9,4 +9,4 @@ You can automate step #1 by running the sync.sh Bash script.  First, define the 
 ```
 $ export MISSION_PATH="${HOME}/Documents/Arma 3/missions"
 ```
-Next, `cd` to the Combat Den source directory and run `sync.sh`.
+Next, `cd` to the Combat Den source directory and run `sync.sh`.  It is important to run `sync.sh` from the top source directory.
