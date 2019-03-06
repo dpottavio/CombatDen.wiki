@@ -16,4 +16,8 @@ If you don't have Bash (or `sync.sh` is not working), you can perform step #1 by
 1. Copy the directories in `\missions\*` to your Eden mission folder and add the filename prefix `CombatDen.`.
 2. Copy the directories `\config`, and `functions` to each if the Eden mission folders you created in the previous step.
 3. Copy all the files with the following extensions from the top of the source path to each Eden mission folder: `*.sqf`, `*.hpp`, `*.ext`.
- 
+
+# Whitelisting New Factions
+Factions can be made available as either friendly or enemy units by whitelisting them.  To do this, follow the steps below.  Once a faction is whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.
+## Steps
+TBD 
