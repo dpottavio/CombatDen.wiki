@@ -6,6 +6,7 @@ To build Combat Den, you will need the Eden Editor and it's highly recommended t
 
 ## Using sync.sh
 You can automate step #1 by running the sync.sh Bash script.  First, define the full path of the Eden mission folder in a Bash terminal.
+ex.
 ```
 $ export MISSION_PATH="${HOME}/Documents/Arma 3/missions"
 ```
