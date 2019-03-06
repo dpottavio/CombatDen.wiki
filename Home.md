@@ -1,6 +1,6 @@
 # Building from Source
 To build Combat Den, you will need the Eden Editor and it's highly recommended that you also have the Bash shell.  Building requires the following steps:
-1. Copy the source contents into the Eden mission folder.  You can do this by running `sync.sh`, or you can copy them by hand.  See the "Copy Source Contents" sections below for more details.
+1. Copy the source contents into the Eden mission folder.  You can do this by running `sync.sh`, or you can copy them by hand.  See the "Copy Source Contents" sections below for more details on each approach.
 2. Open the mission folders in Eden.
 3. Export the mission to Single or Multiplayer.
 
