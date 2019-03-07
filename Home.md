@@ -17,7 +17,29 @@ If you don't have Bash (or `sync.sh` is not working), you can perform step #1 by
 2. Copy the directories `\config`, and `functions` to each if the Eden mission folders you created in the previous step.
 3. Copy all the files with the following extensions from the top of the source path to each Eden mission folder: `*.sqf`, `*.hpp`, `*.ext`.
 
-# Whitelisting New Factions
-Factions can be made available as either friendly or enemy units by whitelisting them.  To do this, follow the steps below.  Once a faction is whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.
+# Whitelisting New Factions 
+**(This section is WIP)**
+
+New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime is the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps:
 ## Steps
-TBD 
+1. Update `\config\CfgFactions.cpp` by adding a new class to represent the faction.  For example,
+```
+class SpaceMarines 
+{
+    side        = "WEST";                     // defines the side the faction belongs to
+    name        = "Space Marines";            // name as it will appear in CBA Settings
+    flagTexture = "sm\addon\flags\flag.paa";  // flag texture used in the staging area
+    addon       = "WAR"                       // used to distinguish duplicate factions from different addons
+};
+```
+2. Add the new faction class to each terrain type you want the faction to belong to in `\config\CfgFactions.cpp`.  The faction will only be available in terrains it belongs to.  For example, if the faction is not added to `class Topical`, it will not be available in Tanoa. 
+```
+class SemiArid
+{
+        ...
+        class RhsUsmc       : RhsUsmc {};
+        class Uk3CbBaf      : Uk3CbBaf {};
+        class SpaceMarines  : SpaceMarines {};  // <--- New Faction
+        ...
+};
+``` 
