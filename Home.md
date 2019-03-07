@@ -26,10 +26,11 @@ New factions can be made available by whitelisting them.   Once a faction is whi
 ```
 class SpaceMarines 
 {
-    side        = "WEST";                     // defines the side the faction belongs to
-    name        = "Space Marines";            // name as it will appear in CBA Settings
-    flagTexture = "sm\addon\flags\flag.paa";  // flag texture used in the staging area
-    addon       = "WAR"                       // used to distinguish duplicate factions from different addons
+   
+    side        = "WEST";               // side the faction belongs to         
+    name        = "Space Marines";      // name as it will appear in CBA Settings       
+    flagTexture = "sm\addon\flag.paa";  // flag texture used in the staging area
+    addon       = "WAR"                 // name of addon                    
 };
 ```
 2. Add the new faction class to each terrain type you want the faction to belong to in `\config\CfgFactions.cpp`.  The faction will only be available in terrains it belongs to.  For example, if the faction is not added to `class Topical`, it will not be available in Tanoa. 
