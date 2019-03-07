@@ -20,7 +20,7 @@ If you don't have Bash (or `sync.sh` is not working), you can perform step #1 by
 # Whitelisting New Factions 
 **(This section is WIP)**
 
-New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime is the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps:
+New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps:
 ## Steps
 1. Update `\config\CfgFactions.cpp` by adding a new class to represent the faction.  For example,
 ```
