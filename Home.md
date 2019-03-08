@@ -23,9 +23,10 @@ If you don't have Bash (or `sync.sh` is not working), you can perform step #1 by
 ## Whitelisting New Factions 
 **(This section is WIP)**
 
-New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps:
+New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps.  This section assumes you have a working understanding of Arma 3 config file semantics and syntax.
 ## Steps
-1. Update `\config\CfgFactions.cpp` by adding a new class to represent the faction.  For example,
+### 1. Update CfgFactions.cpp
+Update `\config\CfgFactions.cpp` by adding a new class to represent the faction.  For example,
 ```
 class SpaceMarines 
 {
@@ -36,7 +37,7 @@ class SpaceMarines
     addon       = "WAR"                 // name of addon                    
 };
 ```
-2. Add the new faction class to each terrain type you want the faction to belong to in `\config\CfgFactions.cpp`.  The faction will only be available in terrains it belongs to.  For example, if the faction is not added to `class Topical`, it will not be available in Tanoa. 
+Add the new faction class to each terrain type you want the faction to belong to in `\config\CfgFactions.cpp`.  The faction will only be available in terrains it belongs to.  For example, if the faction is not added to `class Topical`, it will not be available in Tanoa. 
 ```
 class SemiArid
 {
@@ -46,4 +47,27 @@ class SemiArid
         class SpaceMarines  : SpaceMarines {};  // <--- New Faction
         ...
 };
-``` 
+```
+### 2. Update CfgArsenal.cpp
+Add the faction to `\config\CfgArsenal.cpp`.  This populates the Virtual Arsenal with weapons for this faction.  Only items included in this config will appear in the Arsenal for the faction.
+
+Each faction class in `CfgArsenal.cpp` must contain a subclass for each supported region.  This allows some flexibility for offering different equipment depending on the terrain.  For example, in a Tropic terrain, the faction may have a list of green colored items.
+
+There is an `ArsenalBase` class that is indented to be the base class for all factions.  This contains common items such as a map, compass, smoke grenades, etc.  The purpose is to avoid having to constantly redefine duplicate items for each faction.
+
+Below is a simple example of how to define a faction in `CfgArsenal.cpp`.  Take a look at existing factions in this file for more in-depth examples.  
+```
+class SpaceMarines
+{
+        class SemiArid    : ArsenalBase
+        {
+            weapons[] = {
+              "TAN_LASER_CANNON"
+              "TAN_LASER_RIFLE"
+            };
+        };
+        class Arid        : ArsenalBase {};
+        class Tropic      : ArsenalBase {};
+        class Wood        : ArsenalBase {};
+};
+```
