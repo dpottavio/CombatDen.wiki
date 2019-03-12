@@ -7,6 +7,8 @@ To build Combat Den, you will need the Eden Editor and it's highly recommended t
 2. Open the mission folders in Eden.
 3. Export the mission to Single or Multiplayer.
 
+An alternative to using the Eden Editor to build the mission PBOs is using FileBank from BI's Arma 3 Tools.
+
 ### Copy Source Contents by sync.sh
 You can automate step #1 by running the `sync.sh` Bash script.  First, define the full path of the Eden mission folder in a Bash terminal.
 ```
