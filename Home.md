@@ -61,15 +61,15 @@ Below is a simple example of how to define a faction in `CfgArsenal.cpp`.  Take 
 ```
 class SpaceMarines
 {
-        class SemiArid    : ArsenalBase
+        class SemiArid : ArsenalBase
         {
             weapons[] = {
               "TAN_LASER_CANNON"
               "TAN_LASER_RIFLE"
             };
         };
-        class Arid        : ArsenalBase {};
-        class Tropic      : ArsenalBase {};
-        class Wood        : ArsenalBase {};
+        class Arid   : ArsenalBase {};
+        class Tropic : ArsenalBase {};
+        class Wood   : ArsenalBase {};
 };
 ```
