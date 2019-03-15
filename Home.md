@@ -2,7 +2,7 @@
 This page outlines the steps required to make changes to Combat Den.  This includes adding new terrains, adding new factions, and developing new missions.  Or if you wish, you can use this information to build your own version that has different characteristics than what this repo has to offer.  The choice is yours. 
 
 ## Building from Source
-To build Combat Den, you will need either the Eden Editor, or [FileBank](https://community.bistudio.com/wiki/FileBank) from BI Arma 3 Tools.  To build, simply run the `build.py` script in at the top source directory.  You will need to provide a destination directory as an argument, this is where the mission files will be copied to.
+To build Combat Den, you will need Python3, and either the Eden Editor, or [FileBank](https://community.bistudio.com/wiki/FileBank) from BI Arma 3 Tools.  To build, simply run the `build.py` script in at the top source directory.  You will need to provide a destination directory as an argument, this is where the mission files will be copied to.
 ```
 build.py "C:\Users\foo\Documents\Arma 3\missions"
 ```
