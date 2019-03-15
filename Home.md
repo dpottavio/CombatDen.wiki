@@ -2,26 +2,20 @@
 This page outlines the steps required to make changes to Combat Den.  This includes adding new terrains, adding new factions, and developing new missions.  Or if you wish, you can use this information to build your own version that has different characteristics than what this repo has to offer.  The choice is yours. 
 
 ## Building from Source
-To build Combat Den, you will need the Eden Editor and it's highly recommended that you also have the Bash shell.  Building requires the following steps:
-1. Copy the source contents into the Eden mission folder.  You can do this by running `sync.sh`, or you can copy them by hand.  See the "Copy Source Contents" sections below for more details on each approach.
-2. Open the mission folders in Eden.
-3. Export the mission to Single or Multiplayer.
-
-An alternative to using the Eden Editor to build the mission PBOs is using FileBank from BI's Arma 3 Tools.
-
-### Copy Source Contents by sync.sh
-You can automate step #1 by running the `sync.sh` Bash script.  First, define the full path of the Eden mission folder in a Bash terminal.
+To build Combat Den, you will need either the Eden Editor, or [FileBank](https://community.bistudio.com/wiki/FileBank) from BI Arma 3 Tools.  To build, simply run the `build.py` script in at the top source directory.  You will need to provide a destination directory as an argument, this is where the mission files will be copied to.
 ```
-$ export MISSION_PATH="${HOME}/Documents/Arma 3/missions"
+build.py "C:\Users\foo\Documents\Arma 3\missions"
 ```
-Next, `cd` to the Combat Den source directory and run `sync.sh`.  It is important to run `sync.sh` from the top source directory.
+If you are using the Eden Editor to build the pbo files, the destination argument should be the Arma 3 missions folder, e.g., `\Documents\Arma 3\missions`.  Once the mission files are copied, open them in the Eden editor and export them to Single or Multiplayer.  You will need to do this for each mission file.
 
-### Copy Source Contents by Hand
-If you don't have Bash (or `sync.sh` is not working), you can perform step #1 by hand.  The steps are as follows:
-1. Copy the directories in `\missions\*` to your Eden mission folder and add the filename prefix `CombatDen.`.
-2. Copy the directories `\config`, and `functions` to each if the Eden mission folders you created in the previous step.
-3. Copy all the files with the following extensions from the top of the source path to each Eden mission folder: `*.sqf`, `*.hpp`, `*.ext`.
-
+While the Eden approach can be useful if you want to make changes to the sqm file, it can be tedious to build each mission this way.  There is an optional `--pbo` flag that `build.py` supports which will build the pbo files for you.  This option copies the mission files to the destination and builds the pbo files.  The pbo files will be located at the top of the destination path.  However, this option requires that `FileBank` is in your path.
+```
+build.py --pbo "C:\Users\foo\Documents\Arma 3\missions"
+```
+Another option that may be useful for distributing the mission pbo files is `--zip`.  This option builds the pbo files and compresses them into a single zip file.  The zip file will be located in the destination path you specify.
+```
+build.py --zip "C:\Users\foo\Documents\Arma 3\missions"
+``` 
 ## Whitelisting New Factions 
 **(This section is WIP)**
 
