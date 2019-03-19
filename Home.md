@@ -20,9 +20,11 @@ Another option that may be useful for distributing the mission pbo files is `--z
 build.py --zip "C:\Users\foo\Documents\Arma 3\missions"
 ``` 
 -->
-## Whitelisting New Factions 
-**(This section is WIP)**
 
+<!--
+WIP
+
+## Whitelisting New Factions 
 New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps.  This section assumes you have a working understanding of Arma 3 config file semantics and syntax.
 ### Steps
 #### 1. Update CfgFactions.cpp
@@ -71,3 +73,4 @@ class SpaceMarines
         class Wood   : ArsenalBase {};
 };
 ```
+-->
