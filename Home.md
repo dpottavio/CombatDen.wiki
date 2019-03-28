@@ -18,11 +18,19 @@ Another option that may be useful for distributing the mission pbo files is `--z
 ```
 build.py --zip "C:\Users\foo\Documents\Arma 3\missions"
 ``` 
-<!--
-WIP
+
 
 ## Whitelisting New Factions 
-New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps.  This section assumes you have a working understanding of Arma 3 config file semantics and syntax.
+New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps.  You will need a working understanding of Arma 3 config file semantics and syntax.
+
+Whitelisting a new faction requires making updates to the following config files.  Try to follow the pattern used by existing factions when adding new ones.
+1. CfgArsenal.cpp - items available in the Virtual Arsenal
+2. CfgEquipment - items that opfor factions may have for some of the missions
+3. CfgFactions.cpp - basic information about the faction including side, name, etc.
+4. CfgLoadout.cpp - defines what loadout each faction can default to
+5. CfgVehicles.cpp - defines vehicles available to blufor factions
+<!--
+WIP
 ### Steps
 #### 1. Update CfgFactions.cpp
 Update `\config\CfgFactions.cpp` by adding a new class to represent the faction.  For example,
@@ -70,4 +78,8 @@ class SpaceMarines
         class Wood   : ArsenalBase {};
 };
 ```
+### 3. Update CfgEquipment.cpp
+Update `config\CfgEquipment.cpp` to include the faction.  This config contains static objects that enemy factions may have during a mission.  Take a look at existing factions and follow the pattern.
+
+### 4. 
 -->
