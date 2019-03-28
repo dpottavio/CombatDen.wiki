@@ -4,16 +4,13 @@ This page outlines the steps required to make changes to Combat Den.  This inclu
 *This document is currently a Work-In-Progress.*
 
 ## Building from Source
-To build Combat Den, you will need Python3, and either the Eden Editor, or [FileBank](https://community.bistudio.com/wiki/FileBank) from BI Arma 3 Tools.  To build, simply run the `build.py` script from the command prompt at the top of the source directory.  You will need to provide a destination directory as an argument, this is where the mission files will be copied to.
+To build Combat Den, you will need Python3.  To build, simply run the `build.py` script from the command prompt at the top of the source directory.  You will need to provide a destination directory as an argument, this is where the mission files will be copied to.
 ```
 build.py "C:\Users\foo\Documents\Arma 3\missions"
 ```
 If you are using the Eden Editor to build the pbo files, the destination argument should be the Arma 3 missions folder, e.g., `\Documents\Arma 3\missions`.  Once the mission files are copied, open them in the Eden editor and export them to Single or Multiplayer.  Or pack each mission into a pbo using `FileBank`.
 
-<!--
-These options don't work yet...
-
-While the Eden approach can be useful if you want to make changes to the sqm file, it can be tedious to build each mission this way.  There is an optional `--pbo` flag that `build.py` supports which will build the pbo files for you.  This option copies the mission files to the destination and builds the pbo files.  The pbo files will be located at the top of the destination path.  However, this option requires that `FileBank` is in your path.
+While the Eden approach can be useful if you want to make changes to the sqm file, it can be tedious to build each mission this way.  There is an optional `--pbo` flag that `build.py` supports which will build the pbo files for you.  This option copies the mission files to the destination and builds the pbo files.  The pbo files will be located at the top of the destination path.
 ```
 build.py --pbo "C:\Users\foo\Documents\Arma 3\missions"
 ```
@@ -21,8 +18,6 @@ Another option that may be useful for distributing the mission pbo files is `--z
 ```
 build.py --zip "C:\Users\foo\Documents\Arma 3\missions"
 ``` 
--->
-
 <!--
 WIP
 
