@@ -27,8 +27,9 @@ Whitelisting a new faction requires making updates to the following config files
 1. CfgArsenal.cpp - items available in the Virtual Arsenal
 2. CfgEquipment - items that opfor factions may have for some of the missions
 3. CfgFactions.cpp - basic information about the faction including side, name, etc.
-4. CfgLoadout.cpp - defines what loadout each faction can default to
-5. CfgVehicles.cpp - defines vehicles available to blufor factions
+4. CfgGroups.cpp - defines unit groups used in each mission
+5. CfgLoadout.cpp - defines what loadout each faction can default to
+6. CfgVehicles.cpp - defines vehicles available to blufor factions
 <!--
 WIP
 ### Steps
