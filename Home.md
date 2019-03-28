@@ -25,7 +25,7 @@ New factions can be made available by whitelisting them.   Once a faction is whi
 
 Whitelisting a new faction requires making updates to the following config files.  Try to follow the pattern used by existing factions when adding new ones.
 1. CfgArsenal.cpp - items available in the Virtual Arsenal
-2. CfgEquipment - items that opfor factions may have for some of the missions
+2. CfgEquipment.cpp - items that opfor factions may have for some of the missions
 3. CfgFactions.cpp - basic information about the faction including side, name, etc.
 4. CfgGroups.cpp - defines unit groups used in each mission
 5. CfgLoadout.cpp - defines what loadout each faction can default to
