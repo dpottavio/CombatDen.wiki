@@ -24,12 +24,12 @@ build.py --zip "C:\Users\foo\Documents\Arma 3\missions"
 New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps.  You will need a working understanding of Arma 3 config file semantics and syntax.
 
 Whitelisting a new faction requires making updates to the following config files.  Try to follow the pattern used by existing factions when adding new ones.
-1. CfgArsenal.cpp - items available in the Virtual Arsenal
-2. CfgEquipment.cpp - items that opfor factions may have for some of the missions
-3. CfgFactions.cpp - basic information about the faction including side, name, etc.
-4. CfgGroups.cpp - defines unit groups used in each mission
-5. CfgLoadout.cpp - defines what loadout each faction can default to
-6. CfgVehicles.cpp - defines vehicles available to blufor factions
+1. **CfgArsenal.cpp** - items available in the Virtual Arsenal
+2. **CfgEquipment.cpp** - items that opfor factions may have for some of the missions
+3. **CfgFactions.cpp** - basic information about the faction including side, name, etc.
+4. **CfgGroups.cpp** - defines unit groups used in each mission
+5. **CfgLoadout.cpp** - defines what loadout each faction can default to
+6. **CfgVehicles.cpp** - defines vehicles available to blufor factions
 <!--
 WIP
 ### Steps
