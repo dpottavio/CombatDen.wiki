@@ -6,7 +6,9 @@ The following list includes a list of factions that may be added to the mission.
 
 ### 3CB BAF 
 
-British Armed Forces from the 3CB team.
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
+|:---   |:---:|  :---:  |:---:|:---: |:---:|
+|BAF    |WEST |X        | X   |  X   | X   |
 
 Requires:
 * [3CB BAF Units](https://steamcommunity.com/sharedfiles/filedetails/?id=893346105)
@@ -14,32 +16,30 @@ Requires:
 
 ### Community Factions Project (CFP)
 
-CFP adds a number of additional enemy factions depending on the terrain.
-
-Faction List:
-* AlQaeda
-* Al Shabaab
-* Boko Haram
-* Guerrilla
-* Hamas
-* Hezbollah
-* Isis
+|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |
+|:---       |:---:|  :---:  |:---:|:---: |:---:|
+| AlQaeda   |GUER |    X    | X   |      |     |
+| Al Shabaab|GUER |    X    | X   |      |     | 
+| Boko Haram|GUER |         |     | X    |     |
+| Guerrilla |GUER |         |     | X    |     |
+| Hamas     |GUER |    X    |     |      |     |
+| Hezbollah |GUER |    X    |     |      |     |
+| Isis      |GUER |    X    | X   |      |     |
 
 Requires:
 * [CFP](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841)
 
 ### CUP
 
-CUP adds playable and enemy factions.  Some factions have terrain dependencies.
-
-Faction List:
-* ChDkz
-* BAF
-* Bundeswehr
-* Russia
-* Takistan
-* Takistan Militia
-* USMC 
+|Faction           |Side |Semi-Arid|Arid |Tropic|Wood |
+|:---              |:---:|  :---:  |:---:|:---: |:---:|
+| ChDkz            |EAST |         |     |      |  X  |
+| BAF              |WEST |    X    | X   | X    |  X  | 
+| Bundeswehr       |EAST |    X    | X   | X    |  X  |
+| Russia           |EAST |    X    | X   | X    |  X  |
+| Takistan         |EAST |         | X   |      |     |
+| Takistan Militia |EAST |         | X   |      |     |
+| USMC             |WEST |    X    | X   | X    |  X  |
 
 Requires:
 * [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)
@@ -48,28 +48,31 @@ Requires:
 
 ### Project OPFOR (LOP)
 
-LOP adds enemy factions depending on the terrain.
-
-Faction List:
-* ChDkz
-* Generic Guerrillas
-* Insurgent
-* Isis
-* Novo
+|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |
+|:---       |:---:|  :---:  |:---:|:---: |:---:|
+| ChDkz     |EAST |         |     |      | X   |
+| Guerrilla |GUER |    X    |     | X    |     | 
+| Insurgent |GUER |    X    |     | X    |     |
+| Isis      |GUER |         |  X  |      |     |
+| Novo      |EAST |         |     |      | X   |
 
 Requires:
 * [ProjectOPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
 ### RHS Russia
 
-Russia from Red Hammer Studios 
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
+|:---   |:---:|  :---:  |:---:|:---: |:---:|
+|Russia |EAST |X        | X   |  X   | X   |
 
 Requires
 * [RHS Russia](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 
 ### RHS USMC
 
-US Marine Corps. from Red Hammer Studios
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
+|:---   |:---:|  :---:  |:---:|:---: |:---:|
+|USMC   |WEST |X        | X   |  X   | X   |
 
 Requires:
 * [RHS USMC](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117) 
