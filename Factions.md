@@ -1,4 +1,14 @@
-A number of factions are supported as playable and enemy units.  By default, NATO, CSAT, and FIA are supported factions.  Additional factions may be added from 3rd party mods.  Some 3rd party mods require more than one addon to be functional.  This full list of 3rd party modes includes the following.  Be sure to check any their dependancies.
+A number of factions are supported as playable and enemy units.  By default, NATO, CSAT, and FIA are supported factions.  Additional factions may be added from third party addons.  Each faction is assigned a side and terrain property.  The side determines a faction's enemies.  All sides are at war with each other, any two faction that are not on the same side are enemies.
+
+A faction is only available if it is assigned to the terrain the mission is running on.  For example, FIA is assigned to Semi-Arid and Arid terrains.  Therefore, FIA is not available on Tano because that terrain is Tropic.  Larger factions such as NATO and CSAT support all terrain types.   
+
+## Sides
+
+| Side       | Alias |
+| :---       | :---  |
+| Opfor      | EAST  |
+| Resistance | GUER  |
+| Blufor     | WEST  |
 
 ## Vanilla Factions
 
