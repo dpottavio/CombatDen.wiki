@@ -1,5 +1,13 @@
 A number of factions are supported as playable and enemy units.  By default, NATO, CSAT, and FIA are supported factions.  Additional factions may be added from 3rd party mods.  Some 3rd party mods require more than one addon to be functional.  This full list of 3rd party modes includes the following.  Be sure to check any their dependancies.
 
+## Vanilla Factions
+
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
+|:---   |:---:|  :---:  |:---:|:---: |:---:|
+|NATO   |WEST |X        | X   |  X   | X   |
+|CSAT   |EAST |X        | X   |  X   | X   |
+|FIA    |GUER |X        | X   |      |     |
+
 ## Optional Factions
 
 The following list includes a list of factions that may be added to the mission.  The mission detects the factions (and their dependancies) at mission start, so no need to perform any additional configuration.  To add any of the factions below, simply load and of the mods under the "Requires" section.
