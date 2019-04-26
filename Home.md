@@ -7,3 +7,6 @@ If you are interested in modifying an or building the mission by hand, please ta
 
 ### Factions
 For information regarding the various supported factions, please see the [Factions](https://github.com/dpottavio/CombatDen/wiki/Factions) page.
+
+### Settings
+Mission settings are available through the [CBA Settings System](https://github.com/CBATeam/CBA_A3/wiki/CBA-Settings-System).  The settings menu is available through the `Configure Addons` button during the mission briefing.  Combat Den settings are located at `Server -> Addons -> Combat Den`.
