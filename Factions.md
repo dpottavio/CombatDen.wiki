@@ -55,7 +55,7 @@ Requires:
 |:---              |:---:|  :---:  |:---:|:---: |:---:|
 | ChDkz            |EAST |         |     |      |  X  |
 | BAF              |WEST |    X    | X   | X    |  X  | 
-| Bundeswehr       |EAST |    X    | X   | X    |  X  |
+| Bundeswehr       |WEST |    X    | X   | X    |  X  |
 | Russia           |EAST |    X    | X   | X    |  X  |
 | Takistan         |EAST |         | X   |      |     |
 | Takistan Militia |EAST |         | X   |      |     |
