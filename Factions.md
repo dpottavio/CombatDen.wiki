@@ -2,7 +2,7 @@ A number of factions are supported as playable and enemy units.  By default, NAT
 
 A faction is only available if it is assigned to the terrain the mission is running on.  For example, FIA is assigned to Semi-Arid and Arid terrains.  Therefore, FIA is not available on Tano because that terrain is Tropic.  Larger factions such as NATO and CSAT support all terrain types.
 
-Factions belonging to sides EAST and WEST are playable.  GUER factions are not yet playable.  All factions available as enemy units.  Players can configure friendly and enemy factions through the CBA Settings menu.  By default, friendly and enemy factions are random.
+Factions belonging to sides EAST and WEST are playable.  GUER factions are not yet playable.  All factions are available as enemy units.  Players can configure friendly and enemy factions through the CBA Settings menu.  By default, friendly and enemy factions are random.
 
 ## Sides
 
@@ -53,12 +53,12 @@ Requires:
 
 |Faction           |Side |Semi-Arid|Arid |Tropic|Wood |
 |:---              |:---:|  :---:  |:---:|:---: |:---:|
-| ChDkz            |EAST |         |     |      |  X  |
+| ChDkz            |GUER |         |     |      |  X  |
 | BAF              |WEST |    X    | X   | X    |  X  | 
 | Bundeswehr       |WEST |    X    | X   | X    |  X  |
 | Russia           |EAST |    X    | X   | X    |  X  |
 | Takistan         |EAST |         | X   |      |     |
-| Takistan Militia |EAST |         | X   |      |     |
+| Takistan Militia |GUER |         | X   |      |     |
 | USMC             |WEST |    X    | X   | X    |  X  |
 
 Requires:
@@ -70,11 +70,11 @@ Requires:
 
 |Faction    |Side |Semi-Arid|Arid |Tropic|Wood |
 |:---       |:---:|  :---:  |:---:|:---: |:---:|
-| ChDkz     |EAST |         |     |      | X   |
+| ChDkz     |GUER |         |     |      | X   |
 | Guerrilla |GUER |    X    |     | X    |     | 
 | Insurgent |GUER |    X    |     | X    |     |
 | Isis      |GUER |         |  X  |      |     |
-| Novo      |EAST |         |     |      | X   |
+| Novo      |GUER |         |     |      | X   |
 
 Requires:
 * [ProjectOPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
