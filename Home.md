@@ -2,6 +2,9 @@
 
 The pages of this Wiki are designed to document the various features of the mission as well as how to make changes.  Currently this is a work-in-progress and more pages will be added in time.  However, if you have any questions please read through this Wiki first before posting a question.
 
+### Arsenal
+Players have access to the Virtual Arsenal (VA) and Mission Loadout Menu (MLM) at the start of each mission.  The VA is located in the crate at each staging area.  The MLM provides inventory access to AI units, and contains pre-set loadout configurations for each unit role.  To access these resources, use the ACE interact key on the crate.
+
 ### Development
 If you are interested in modifying an or building the mission by hand, please take a look at the [Development](https://github.com/dpottavio/CombatDen/wiki/Development) page.
 
