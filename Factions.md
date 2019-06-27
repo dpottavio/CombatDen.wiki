@@ -21,6 +21,17 @@ Only factions belonging to sides EAST and WEST are playable.  All factions are a
 |NATO     |WEST |X        | X   |  X   | X   |
 |Syndikat |GUER |         |     |  X   |     |
 
+## GM Factions
+
+|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |
+|:---     |:---:|  :---:  |:---:|:---: |:---:|
+| Denmark | WEST|         |     | X    | X   |
+| East Germany | EAST| X  |  X  | X    | X   |
+| West Germany | EAST| X  |  X  | X    | X   |
+
+Requires:
+* [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
+
 ## Third Party Factions
 
 The following list includes a list of factions that may be added to the mission.  The mission detects the factions (and their dependancies) at mission start, so no need to perform any additional configuration.  To add any of the factions below, simply load and of the mods under the "Requires" section.
