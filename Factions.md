@@ -14,8 +14,8 @@ Only factions belonging to sides EAST and WEST are playable.  All factions are a
 
 ## Vanilla Factions
 
-|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |
-|:---     |:---:|  :---:  |:---:|:---: |:---:|
+|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---     |:---:|  :---:  |:---:|:---: |:---:|:---:
 |CSAT     |EAST |X        | X   |  X   | X   |
 |FIA      |GUER |X        | X   |      |     |
 |NATO     |WEST |X        | X   |  X   | X   |
@@ -23,11 +23,11 @@ Only factions belonging to sides EAST and WEST are playable.  All factions are a
 
 ## GM Factions
 
-|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |
-|:---     |:---:|  :---:  |:---:|:---: |:---:|
-| Denmark | WEST|         |     | X    | X   |
-| East Germany | EAST| X  |  X  | X    | X   |
-| West Germany | EAST| X  |  X  | X    | X   |
+|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |Winter|
+|:---     |:---:|  :---:  |:---:|:---: |:---:|:---:|
+| Denmark | WEST|         |     | X    | X   |X
+| East Germany | EAST| X  |  X  | X    | X   |X
+| West Germany | EAST| X  |  X  | X    | X   |X
 
 Requires:
 * [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
@@ -38,9 +38,9 @@ The following list includes a list of factions that may be added to the mission.
 
 ### 3CB BAF 
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
-|:---   |:---:|  :---:  |:---:|:---: |:---:|
-|BAF    |WEST |X        | X   |  X   | X   |
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
+|BAF    |WEST |X        | X   |  X   | X   |X
 
 Requires:
 * [3CB BAF Units](https://steamcommunity.com/sharedfiles/filedetails/?id=893346105)
@@ -48,8 +48,8 @@ Requires:
 
 ### Community Factions Project (CFP)
 
-|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |
-|:---       |:---:|  :---:  |:---:|:---: |:---:|
+|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
 | AlQaeda   |GUER |    X    | X   |      |     |
 | Al Shabaab|GUER |    X    | X   |      |     | 
 | Boko Haram|GUER |         |     | X    |     |
@@ -63,15 +63,15 @@ Requires:
 
 ### CUP
 
-|Faction           |Side |Semi-Arid|Arid |Tropic|Wood |
-|:---              |:---:|  :---:  |:---:|:---: |:---:|
-| ChDkz            |GUER |         |     |      |  X  |
-| BAF              |WEST |    X    | X   | X    |  X  | 
-| Bundeswehr       |WEST |    X    | X   | X    |  X  |
-| Russia           |EAST |    X    | X   | X    |  X  |
+|Faction           |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---              |:---:|  :---:  |:---:|:---: |:---:|:---:
+| ChDkz            |GUER |         |     |      |  X  |X
+| BAF              |WEST |    X    | X   | X    |  X  |X 
+| Bundeswehr       |WEST |    X    | X   | X    |  X  |X
+| Russia           |EAST |    X    | X   | X    |  X  |X
 | Takistan         |EAST |         | X   |      |     |
 | Takistan Militia |GUER |         | X   |      |     |
-| USMC             |WEST |    X    | X   | X    |  X  |
+| USMC             |WEST |    X    | X   | X    |  X  |X
 
 Requires:
 * [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)
@@ -80,31 +80,31 @@ Requires:
 
 ### Project OPFOR (LOP)
 
-|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |
-|:---       |:---:|  :---:  |:---:|:---: |:---:|
-| ChDkz     |GUER |         |     |      | X   |
+|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
+| ChDkz     |GUER |         |     |      | X   |X
 | Guerrilla |GUER |    X    |     | X    |     | 
 | Insurgent |GUER |    X    |     | X    |     |
 | Isis      |GUER |         |  X  |      |     |
-| Novo      |GUER |         |     |      | X   |
+| Novo      |GUER |         |     |      | X   |X
 
 Requires:
 * [ProjectOPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
 ### RHS Russia
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
-|:---   |:---:|  :---:  |:---:|:---: |:---:|
-|Russia |EAST |X        | X   |  X   | X   |
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
+|Russia |EAST |X        | X   |  X   | X   |X
 
 Requires
 * [RHS Russia](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 
 ### RHS USMC
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |
-|:---   |:---:|  :---:  |:---:|:---: |:---:|
-|USMC   |WEST |X        | X   |  X   | X   |
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
+|USMC   |WEST |X        | X   |  X   | X   |X
 
 Requires:
 * [RHS USMC](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117) 
