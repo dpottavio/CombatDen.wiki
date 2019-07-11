@@ -75,6 +75,7 @@ Requires:
 
 Requires:
 * [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)
+* [CUP Terrain Core](https://steamcommunity.com/sharedfiles/filedetails/?id=583496184)
 * [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914)
 * [CUP Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=541888371)
 
