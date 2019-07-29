@@ -34,7 +34,7 @@ Requires:
 
 ## Third Party Factions
 
-The following list includes a list of factions that may be added to the mission.  The mission detects the factions (and their dependancies) at mission start, so no need to perform any additional configuration.  To add any of the factions below, simply load and of the mods under the "Requires" section.
+The following list includes a list of factions that may be added to the mission.  The mission detects the factions (and their dependancies) at mission start, so no need to perform any additional configuration.  To add any of the factions below, simply load the addons under the "Requires" section.
 
 ### 3CB BAF 
 
