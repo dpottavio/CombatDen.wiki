@@ -27,7 +27,7 @@ Only factions belonging to sides EAST and WEST are playable.  All factions are a
 |:---     |:---:|  :---:  |:---:|:---: |:---:|:---:|
 | Denmark | WEST|         |     | X    | X   |X
 | East Germany | EAST| X  |  X  | X    | X   |X
-| West Germany | EAST| X  |  X  | X    | X   |X
+| West Germany | WEST| X  |  X  | X    | X   |X
 
 Requires:
 * [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
