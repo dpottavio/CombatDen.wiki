@@ -16,7 +16,7 @@ Currently, only factions belonging to sides EAST and WEST are playable.  All fac
 |:---     |:---:|  :---:  |:---:|:---: |:---:|:---:
 |CSAT     |EAST |X        | X   |  X   | X   |
 |FIA      |GUER |X        | X   |      |     |
-|LDF      |GURE |         |     |      | X   |
+|LDF      |GUER |         |     |      | X   |
 |NATO     |WEST |X        | X   |  X   | X   |
 |Syndikat |GUER |         |     |  X   |     |
 
