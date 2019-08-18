@@ -1,6 +1,6 @@
 This page contains a comprehensive list of supported factions.  A faction is only available if the required addons and terrain are loaded.  The sections below list the required addons for each faction, and what terrain type they are available on. 
 
-Currently, only factions belonging to sides EAST and WEST are playable.  All factions are available as enemy units.  Players can configure friendly and enemy factions through the CBA Settings menu.  By default, friendly and enemy factions are random.
+Players can configure friendly and enemy factions through the CBA Settings menu.  By default, friendly and enemy factions are random.  See the tables below for each supported faction and their dependencies. 
 
 ## Sides
 
