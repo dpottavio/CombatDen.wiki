@@ -80,31 +80,39 @@ Requires:
 
 ### Project OPFOR (LOP)
 
-|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
-| ChDkz     |GUER |         |     |      | X   |X
-| Guerrilla |GUER |    X    |     | X    |     | 
-| Insurgent |GUER |    X    |     | X    |     |
-| Isis      |GUER |         |  X  |      |     |
-| Novo      |GUER |         |     |      | X   |X
+|Faction    |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---       |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+| Guerrilla |GUER |        |   X    |     | X    |     | 
+| Insurgent |GUER |        |    X    |     | X    |     |
+| Isis      |GUER |        |         |  X  |      |     |
+| Novo      |GUER |        |         |     |      | X   |X
 
 Requires:
 * [ProjectOPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
+### RHS GREF
+
+|Faction|Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|ChDkz |GUER |X       |X        | X   |  X   | X   |X
+
+Requires
+* [RHS GREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
+
 ### RHS Russia
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
-|Russia |EAST |X        | X   |  X   | X   |X
+|Faction|Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|Russia |EAST |X       |X        | X   |  X   | X   |X
 
 Requires
 * [RHS Russia](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 
 ### RHS USMC
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
-|USMC   |WEST |X        | X   |  X   | X   |X
+|Faction|Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|USMC   |WEST |X       |X        | X   |  X   | X   |X
 
 Requires:
-* [RHS USMC](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117) 
+* [RHS USMC](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
