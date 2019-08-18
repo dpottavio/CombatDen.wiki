@@ -12,21 +12,21 @@ Currently, only factions belonging to sides EAST and WEST are playable.  All fac
 
 ## Vanilla Factions
 
-|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---     |:---:|  :---:  |:---:|:---: |:---:|:---:
-|CSAT     |EAST |X        | X   |  X   | X   |
-|FIA      |GUER |X        | X   |      |     |
-|LDF      |GUER |         |     |      | X   |
-|NATO     |WEST |X        | X   |  X   | X   |
-|Syndikat |GUER |         |     |  X   |     |
+|Faction  |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---     |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|CSAT     |EAST |X       |X        | X   |  X   | X   |
+|FIA      |GUER |        |X        | X   |      |     |
+|LDF      |GUER |X       |         |     |      | X   |
+|NATO     |WEST |X       |X        | X   |  X   | X   |
+|Syndikat |GUER |        |         |     |  X   |     |
 
 ## GM Factions
 
-|Faction  |Side |Semi-Arid|Arid |Tropic|Wood |Winter|
-|:---     |:---:|  :---:  |:---:|:---: |:---:|:---:|
-| Denmark | WEST|         |     | X    | X   |X
-| East Germany | EAST| X  |  X  | X    | X   |X
-| West Germany | WEST| X  |  X  | X    | X   |X
+|Faction       |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter|
+|:---          |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:|
+| Denmark      | WEST|X       |         |     | X    | X   |X
+| East Germany | EAST|X       | X  |  X  | X    | X   |X
+| West Germany | WEST|X       | X  |  X  | X    | X   |X
 
 Requires:
 * [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
@@ -37,9 +37,9 @@ The following list includes a list of factions that may be added to the mission.
 
 ### 3CB BAF 
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
-|BAF    |WEST |X        | X   |  X   | X   |X
+|Faction|Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|BAF    |WEST |X       |X        | X   |  X   | X   |X
 
 Requires:
 * [3CB BAF Units](https://steamcommunity.com/sharedfiles/filedetails/?id=893346105)
@@ -47,30 +47,30 @@ Requires:
 
 ### Community Factions Project (CFP)
 
-|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
-| AlQaeda   |GUER |    X    | X   |      |     |
-| Al Shabaab|GUER |    X    | X   |      |     | 
-| Boko Haram|GUER |         |     | X    |     |
-| Guerrilla |GUER |         |     | X    |     |
-| Hamas     |GUER |    X    |     |      |     |
-| Hezbollah |GUER |    X    |     |      |     |
-| Isis      |GUER |    X    | X   |      |     |
+|Faction    |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---       |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+| AlQaeda   |GUER |        |    X    | X   |      |     |
+| Al Shabaab|GUER |        |    X    | X   |      |     | 
+| Boko Haram|GUER |        |         |     | X    |     |
+| Guerrilla |GUER |        |         |     | X    |     |
+| Hamas     |GUER |        |    X    |     |      |     |
+| Hezbollah |GUER |        |    X    |     |      |     |
+| Isis      |GUER |        |    X    | X   |      |     |
 
 Requires:
 * [CFP](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841)
 
 ### CUP
 
-|Faction           |Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---              |:---:|  :---:  |:---:|:---: |:---:|:---:
-| ChDkz            |GUER |         |     |      |  X  |X
-| BAF              |WEST |    X    | X   | X    |  X  |X 
-| Bundeswehr       |WEST |    X    | X   | X    |  X  |X
-| Russia           |EAST |    X    | X   | X    |  X  |X
-| Takistan         |EAST |         | X   |      |     |
-| Takistan Militia |GUER |         | X   |      |     |
-| USMC             |WEST |    X    | X   | X    |  X  |X
+|Faction           |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---              |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+| ChDkz            |GUER |X       |         |     |      |  X  |X
+| BAF              |WEST |X       |    X    | X   | X    |  X  |X 
+| Bundeswehr       |WEST |X       |    X    | X   | X    |  X  |X
+| Russia           |EAST |X       |    X    | X   | X    |  X  |X
+| Takistan         |EAST |X       |         | X   |      |     |
+| Takistan Militia |GUER |        |         | X   |      |     |
+| USMC             |WEST |X       |    X    | X   | X    |  X  |X
 
 Requires:
 * [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)
