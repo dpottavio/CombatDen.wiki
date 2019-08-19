@@ -14,6 +14,7 @@ Players can configure friendly and enemy factions through the CBA Settings menu.
 
 |Faction  |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
 |:---     |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|AAF      |GUER | X      |X        |     |      |     |     
 |CSAT     |EAST |X       |X        | X   |  X   | X   |
 |FIA      |GUER |        |X        | X   |      |     |
 |LDF      |GUER |X       |         |     |      | X   |
