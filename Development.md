@@ -59,7 +59,7 @@ Add your new terrain as an entry to `CfgWorlds` located in the `config\CfgWorlds
 * Winter
 * Wood
 
-Optionally, the terrain can blacklist locations on the map by defining the member array `blacklist`.  This prevents the mission from selecting these locations.  This can be useful if the position is either inaccessible or too close to the staging area.
+Optionally, the terrain can blacklist locations on the map by defining the member array `blacklist`.  This prevents the mission from selecting these locations.  This can be useful if the position is either inaccessible or too close to the staging area.  Names in the `blacklist` array must be the class name of the location.
 
 Example entry for the Takistan terrain:
 ```
