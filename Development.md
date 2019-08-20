@@ -29,7 +29,7 @@ Porting to a new terrain requires the following steps.  The subsections below go
 8. Add mission file to git folder.
 9. Add Title Picture.
 
-### 1 Choosing Staging Area
+### 1 Choose Staging Area
 Start by creating a new scenario in the Eden editor using the new terrain.  Choose a position on the map to serve as the staging area.  The staging area is where players start the mission.  It is recommended to choose a position that is on the periphery of the map and not near too many locations.
 
 ### 2 Create the Combat Outpost
