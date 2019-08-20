@@ -1,6 +1,4 @@
-This page contains a comprehensive list of supported factions.  A faction is only available if the required addons and terrain are loaded.  The sections below list the required addons for each faction, and what terrain type they are available on. 
-
-Players can configure friendly and enemy factions through the CBA Settings menu.  By default, friendly and enemy factions are random.  See the tables below for each supported faction and their dependencies. 
+This page contains a comprehensive list of supported factions.  A faction is only available if the required addons and terrain are loaded.  The sections below list the required addons for each faction, and what terrain type they are available on.  Players can configure friendly and enemy factions through the CBA Settings menu.  By default, friendly and enemy factions are random.
 
 ## Sides
 
