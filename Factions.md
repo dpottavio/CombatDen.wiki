@@ -93,7 +93,7 @@ Requires:
 
 |Faction|Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
 |:---   |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
-|ChDkz |GUER |X       |X        | X   |  X   | X   |X
+|ChDkz  |GUER |X       |         |     |      | X   |X
 
 Requires
 * [RHS GREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
