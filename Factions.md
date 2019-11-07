@@ -13,10 +13,10 @@ This page contains a comprehensive list of supported factions.  A faction is onl
 |Faction  |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
 |:---     |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
 |AAF      |GUER | X      |X        |     |      |     |     
-|CSAT     |EAST |X       |X        | X   |  X   | X   |
+|CSAT     |EAST |X       |X        | X   |  X   | X   |X
 |FIA      |GUER |        |X        | X   |      |     |
-|LDF      |GUER |X       |         |     |      | X   |
-|NATO     |WEST |X       |X        | X   |  X   | X   |
+|LDF      |GUER |X       |         |     |      | X   |X
+|NATO     |WEST |X       |X        | X   |  X   | X   |X
 |Syndikat |GUER |        |         |     |  X   |     |
 
 ## GM Factions
