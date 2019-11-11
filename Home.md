@@ -26,7 +26,7 @@ What you **can** do
 * ✅ Combine this work with other works.
 
 What you **cannot** do
-* ❌ Sub-license this work.  Any version of this work you distribute must be licensed under the terms of the LGPL only.  If you combine this work with other works, this condition only applies to this work. 
+* ❌ Sub-license this work.  Any version of this work you distribute (including modified versions) must be licensed under the terms of the LGPL only.  If you combine this work with other works, this condition only applies to this work. 
 
 What you **must** do 
 * ⚠️ Include the LICENSE and LICENSE.GPL files with any version of this work you distribute.
