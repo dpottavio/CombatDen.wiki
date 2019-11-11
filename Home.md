@@ -22,8 +22,7 @@ file for a complete legal version of this license.
 What you **can** do
 * ✅ Use this work for commercial purposes.  This includes running on a monetized server.
 * ✅ Make changes to this work.
-* ✅ Redistribute original version of this work.
-* ✅ Distribute modified versions of this work.
+* ✅ Distribute this work, or modified versions of this work.
 * ✅ Combine this work with other works.
 
 What you **cannot** do
