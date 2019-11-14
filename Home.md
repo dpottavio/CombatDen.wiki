@@ -29,9 +29,9 @@ file for a complete legal version of this license.
 * ❌ Sub-license this work.  Any version of this work you distribute (including modified versions) must be licensed under the terms of the LGPL only.  If you combine this work with other works, this condition only applies to this work. 
 
 ### What you must do 
-* ⚠️ Include the LICENSE and LICENSE.GPL files with any version of this work you distribute.
-* ⚠️ If you distribute a modified version of this work, include a notice that you made changes.
-* ⚠️ Include all original Copyright notices from this work.
+* ℹ️ Include the LICENSE and LICENSE.GPL files with any version of this work you distribute.
+* ℹ️ If you distribute a modified version of this work, include a notice that you made changes.
+* ℹ️ Include all original Copyright notices from this work.
 
 ## Settings
 Mission settings are available through the [CBA Settings System](https://github.com/CBATeam/CBA_A3/wiki/CBA-Settings-System).  The settings menu is available through the `Configure Addons` button during the mission briefing.  Combat Den settings are located at `Server -> Addons -> Combat Den`.
