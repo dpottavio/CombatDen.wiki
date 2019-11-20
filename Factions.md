@@ -19,17 +19,6 @@ This page contains a comprehensive list of supported factions.  A faction is onl
 |NATO     |WEST |X       |X        | X   |  X   | X   |X
 |Syndikat |GUER |        |         |     |  X   |     |
 
-## GM Factions
-
-|Faction       |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter|
-|:---          |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:|
-| Denmark      | WEST|X       |         |     | X    | X   |X
-| East Germany | EAST|X       | X  |  X  | X    | X   |X
-| West Germany | WEST|X       | X  |  X  | X    | X   |X
-
-Requires:
-* [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
-
 ## Third Party Factions
 
 The following list includes a list of factions that may be added to the mission.  The mission detects the factions (and their dependancies) at mission start, so no need to perform any additional configuration.  To add any of the factions below, simply load the addons under the "Requires" section.
@@ -76,6 +65,17 @@ Requires:
 * [CUP Terrain Core](https://steamcommunity.com/sharedfiles/filedetails/?id=583496184)
 * [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914)
 * [CUP Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=541888371)
+
+### GM Factions
+
+|Faction       |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter|
+|:---          |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:|
+| Denmark      | WEST|X       |         |     | X    | X   |X
+| East Germany | EAST|X       | X  |  X  | X    | X   |X
+| West Germany | WEST|X       | X  |  X  | X    | X   |X
+
+Requires:
+* [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
 ### Project OPFOR (LOP)
 
