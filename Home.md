@@ -17,7 +17,8 @@ This is a brief summary of the GNU Lesser General Public License
 (LGPL) license and how it applies to this work.  *This is not a legal
 document*. Please see the
 [LICENSE](https://github.com/dpottavio/CombatDen/blob/master/LICENSE)
-file for a complete legal version of this license.
+and [LICENSE.GPL](https://github.com/dpottavio/CombatDen/blob/master/LICENSE.GPL)
+files for a complete legal version of this license.
 
 ### What you can do
 * ✅ Use this work for commercial purposes.  This includes running on a monetized server.
