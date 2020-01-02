@@ -77,6 +77,18 @@ Requires:
 Requires:
 * [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
+### IFA3
+
+|Faction    |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
+|:---       |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:
+|Red Army   |EAST |X       |X        |X    |X     |X    |X 
+|UK Army    |GUER |X       |X        |X    |X     |X    |X 
+|US Army    |GUER |X       |X        |X    |X     |X    |X 
+|Wehrmacht  |WEST |X       |X        |X    |X     |X    |X 
+
+Requires:
+* [IFA3 AIO Lite](https://steamcommunity.com/workshop/filedetails/?id=660460283)
+
 ### Project OPFOR (LOP)
 
 |Faction    |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter
