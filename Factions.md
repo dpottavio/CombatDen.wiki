@@ -71,8 +71,8 @@ Requires:
 |Faction       |Side |Playable|Semi-Arid|Arid |Tropic|Wood |Winter|
 |:---          |:---:|:---:   |  :---:  |:---:|:---: |:---:|:---:|
 | Denmark      | WEST|X       |         |     | X    | X   |X
-| East Germany | EAST|X       | X  |  X  | X    | X   |X
-| West Germany | WEST|X       | X  |  X  | X    | X   |X
+| East Germany | EAST|X       | X  |  X  | X    | X   |X   |
+| West Germany | WEST|X       | X  |  X  | X    | X   |X   |
 
 Requires:
 * [Global Mobilization DLC](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
@@ -97,7 +97,8 @@ Requires:
 | Insurgent |GUER |        |    X    |     | X    |     |
 | Isis      |GUER |        |         |  X  |      |     |
 | Novo      |GUER |        |         |     |      | X   |X
-| Takistan  |EAST |        |         | X   |      |     | 
+| Takistan  |EAST |        |         | X   |      |     |
+
 Requires:
 * [ProjectOPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
