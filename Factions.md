@@ -97,7 +97,7 @@ Requires:
 | Insurgent |GUER |        |    X    |     | X    |     |
 | Isis      |GUER |        |         |  X  |      |     |
 | Novo      |GUER |        |         |     |      | X   |X
-
+| Takistan  |EAST |        |         | X   |      |     | 
 Requires:
 * [ProjectOPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
