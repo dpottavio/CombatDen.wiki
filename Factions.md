@@ -37,13 +37,12 @@ Requires:
 
 |Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
-| AlQaeda   |EAST |    X    | X   |      |     |
-| Al Shabaab|EAST |    X    | X   |      |     | 
-| Boko Haram|EAST |         |     | X    |     |
-| Guerrilla |EAST |     | X    |     |
-| Hamas     |EAST |    X    |     |      |     |
-| Hezbollah |EAST |   X    |     |      |     |
-| Isis      |EAST |   X    | X   |      |     |
+| AlQaeda   |EAST |    X    |  X  |      |     |
+| Boko Haram|EAST |         |     |  X   |     |
+| Guerrilla |EAST |         |     |  X   |     |
+| Hamas     |EAST |    X    |  X  |      |     |
+| Hezbollah |EAST |    X    |  X  |      |     |
+| Isis      |EAST |    X    |  X  |      |     |
 
 Requires:
 * [CFP](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841)
