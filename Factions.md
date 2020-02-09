@@ -95,7 +95,7 @@ Requires:
 |:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
 | Guerrilla |EAST |    X    |     |  X   |     | 
 | Insurgent |EAST |    X    |     |  X   |     |
-| Isis      |EAST |         |  X  |      |     |
+| Isis      |EAST |    X    |  X  |      |     |
 | Novo      |EAST |         |     |      | X   |X
 | Takistan  |EAST |         |  X  |      |     |
 
