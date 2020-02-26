@@ -15,7 +15,7 @@ A number of factions are supported as playable and enemy units. NATO, CSAT, AAF,
 
 This is a brief summary of the GNU Lesser General Public License
 (LGPL) license and how it applies to this work.  *This is not a legal
-document*. Please see the
+document*. See the
 [LICENSE](https://github.com/dpottavio/CombatDen/blob/master/LICENSE)
 and [LICENSE.GPL](https://github.com/dpottavio/CombatDen/blob/master/LICENSE.GPL)
 files for a complete legal version of this license.
