@@ -89,6 +89,21 @@ Requires:
 Requires:
 * [IFA3 AIO Lite](https://steamcommunity.com/workshop/filedetails/?id=660460283)
 
+###  Iraqi-Syrian Conflict (ISC)
+
+|Faction           |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+| :---             |:---:|  :---:  |:---:|:---: |:---:|:---:
+| Al Nusra         |GUER |   X     | X   |      |     |
+| Iraqi Army       |WEST |   X     | X   |      |     |
+| Iraqi Police     |WEST |   X     | X   |      |     |
+| Islamic State    |EAST |   X     | X   |      |     |
+| Peshmerga        |WEST |   X     | X   |      |     |
+| Syrian Arab Army |EAST |   X     | X   |      |     |
+| YPG              |WEST |   X     | X   |      |     |
+
+Requires:
+* [ISC](https://steamcommunity.com/workshop/filedetails/?id=874530860)
+
 ### Project OPFOR (LOP)
 
 |Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
