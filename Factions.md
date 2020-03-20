@@ -107,6 +107,7 @@ Requires:
 |Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
 |ChDkz  |GUER |         |     |      | X   |  X
+|NAPA   |GUER |         |     |      | X   |  X
 
 Requires
 * [RHS GREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
@@ -119,6 +120,15 @@ Requires
 
 Requires
 * [RHS Russia](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
+
+### RHS Serbian Armed Forces
+
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
+|Russia |EAST |    X    |     |  X   | X   | X
+
+Requires
+* [RHS SAF](https://steamcommunity.com/workshop/filedetails/?id=843632231)
 
 ### RHS USMC
 
