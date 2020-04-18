@@ -49,16 +49,18 @@ Requires:
 
 ### CUP
 
-|Faction           |Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---              |:---:|  :---:  |:---:|:---: |:---:|:---:
-| ChDkz            |EAST |         |     |      |  X  | X
-| BAF              |WEST |    X    | X   |   X  |  X  | X 
-| Bundeswehr       |WEST |    X    | X   |   X  |  X  | X
-| ION PMC          |GUER |    X    | X   |   X  |  X  | X
-| Russia           |EAST |    X    | X   |   X  |  X  | X
-| Takistan         |EAST |         | X   |      |     |
-| Takistan Militia |EAST |         | X   |      |     |
-| USMC             |WEST |    X    | X   |   X  |  X  | X
+|Faction                       |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---                          |:---:|  :---:  |:---:|:---: |:---:|:---:
+| ChDkz                        |EAST |         |     |      |  X  | X
+| BAF                          |WEST |    X    | X   |   X  |  X  | X 
+| Bundeswehr                   |WEST |    X    | X   |   X  |  X  | X
+| ION PMC                      |GUER |    X    | X   |   X  |  X  | X
+| Russia                       |EAST |    X    | X   |   X  |  X  | X
+| Sahrani Liberation Army (SLA)|EAST |    X    | X   |   X  |  X  | X   
+| Sahrani Royal Army           |GUER|     X    | X   |   X  |  X  | X
+| Takistan                     |EAST |         | X   |      |     |
+| Takistan Militia             |EAST |         | X   |      |     |
+| USMC                         |WEST |    X    | X   |   X  |  X  | X
 
 Requires:
 * [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133)
