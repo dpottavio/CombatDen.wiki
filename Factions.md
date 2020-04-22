@@ -56,7 +56,7 @@ Requires:
 | Bundeswehr                   |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | ION PMC                      |GUER |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | Russia                       |EAST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
-| Sahrani Liberation Army (SLA)|EAST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️   
+| Sahrani Liberation Army      |EAST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️   
 | Sahrani Royal Army           |GUER|     ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | Takistan                     |EAST |         | ✔️   |      |     |
 | Takistan Militia             |EAST |         | ✔️   |      |     |
