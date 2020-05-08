@@ -12,7 +12,7 @@ This page contains a comprehensive list of supported factions.  A faction is onl
 
 |Faction  |Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---     |:---:|  :---:  |:---:|:---: |:---:|:---:
-|AAF      |GUER |✔️      |      |      |     |     
+|AAF      |GUER |✔️      | ✔️   |      |     |     
 |CSAT     |EAST |✔️      | ✔️   |  ✔️ | ✔️  |✔️
 |FIA      |GUER |✔️      | ✔️   |      |     |
 |LDF      |GUER |         |      |      | ✔️  |✔️
@@ -51,15 +51,16 @@ Requires:
 
 |Faction                       |Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---                          |:---:|  :---:  |:---:|:---: |:---:|:---:
-| ChDkz                        |EAST |         |     |      | ✔️  | ✔️
+| ChDkz                        |EAST |           |     |         | ✔️  | ✔️
+| Chernarus Defense Force (CFD)|WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️ 
 | BAF                          |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️ 
 | Bundeswehr                   |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | ION PMC                      |GUER |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | Russia                       |EAST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | Sahrani Liberation Army      |EAST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️   
 | Sahrani Royal Army           |GUER|     ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
-| Takistan                     |EAST |         | ✔️   |      |     |
-| Takistan Militia             |EAST |         | ✔️   |      |     |
+| Takistan                     |EAST |    ✔️    | ✔️   |        |     |
+| Takistan Militia             |EAST |    ✔️    | ✔️   |        |     |
 | USMC                         |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 
 Requires:
@@ -121,10 +122,13 @@ Requires:
 
 ### RHS GREF
 
-|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
-|ChDkz  |GUER |         |     |      | ✔️   |  ✔️
-|NAPA   |GUER |         |     |      | ✔️   |  ✔️
+|Faction                       |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---                          |:---:|  :---:  |:---:|:---: |:---:|:---:
+|ChDkz                         |GUER |         |     |      | ✔️   |  ✔️
+|Chernarus Defense Force (CFD) |WEST |         |     |      | ✔️   | ✔️ 
+|Horizon Islands Defense Force |WEST |         |     | ✔️   |      | 
+|NAPA                          |GUER |         |     |      | ✔️   |  ✔️
+|Tanoa Liberation Army         |EAST |         |     | ✔️   |      | 
 
 Requires
 * [RHS GREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
