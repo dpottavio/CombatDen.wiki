@@ -80,6 +80,6 @@ Once the mission is working, copy the mission `sqm` file to `missions\<worldName
 To add a title picture, copy the image to the following git path `missions\<worldName>\title.jpg`.
 
 ## Adding New Factions
-New factions can be made available by whitelisting them.   Once a faction is whitelisted, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and whitelisted, it is made available either by random selection, or explicitly as a CBA Setting.   To whitelist a faction follow these steps.  You will need a working understanding of Arma 3 config file semantics and syntax.
+New factions can be made available by adding new config files for them.   Once a faction config is added, Combat Den will check at runtime if the faction mod is loaded.  If the faction is loaded and has a config, it is made available either by random selection, or explicitly as a CBA Setting.
 
-Whitelisting a new faction requires adding it's config to `config\factions`.  Try to follow the pattern used by existing factions when adding new ones.
+Adding a new faction requires adding it's config to `config\factions`.  Try to follow the pattern used by existing factions when adding new ones.
