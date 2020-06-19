@@ -5,6 +5,6 @@ access to AI units, and contains pre-set loadout configurations for
 each unit role. To access these resources, interact with the crate at
 the beginning of each mission.
 
-![arsenal figure](../images/arsenal_fig.jpg)
+![arsenal figure](https://raw.githubusercontent.com/wiki/dpottavio/CombatDen/images/arsenal_fig.jpg)
 
-![arsenal figure](../images/loadout_fig.jpg)
+![arsenal figure](https://raw.githubusercontent.com/wiki/dpottavio/CombatDen/images/loadout_fig.jpg)
