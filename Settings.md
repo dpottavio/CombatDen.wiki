@@ -6,7 +6,7 @@ during the mission briefing.  Combat Den settings are located at
 you are making your changes on the server, are logged in as admin, and
 are using the `Server` tab in the CBA Settings interface.
 
-![arsenal figure](/images/configure_fig.jpg)
+![arsenal figure](https://raw.githubusercontent.com/wiki/dpottavio/CombatDen/images/configure_fig.jpg)
 
-![arsenal figure](/images/settings_fig.jpg)
+![arsenal figure](https://raw.githubusercontent.com/wiki/dpottavio/CombatDen/images/settings_fig.jpg)
 
