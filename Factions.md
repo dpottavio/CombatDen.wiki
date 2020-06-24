@@ -144,11 +144,11 @@ Requires
 Requires
 * [RHS RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 
-### RHS Serbian Armed Forces
+### RHS SAF
 
 |Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
-|Russia |EAST |    ✔️  |     |  ✔️  | ✔️  | ✔️
+|Serbia |EAST |    ✔️  |     |  ✔️  | ✔️  | ✔️
 
 Requires
 * [RHS SAF](https://steamcommunity.com/workshop/filedetails/?id=843632231)
