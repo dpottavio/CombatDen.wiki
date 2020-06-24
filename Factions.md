@@ -133,7 +133,7 @@ Requires:
 |Tanoa Liberation Army         |EAST |         |     | ✔️   |      | 
 
 Requires
-* [RHS GREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
+* [RHSGREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
 
 ### RHS AFRF
 
@@ -142,7 +142,7 @@ Requires
 |Russia |EAST |    ✔️  | ✔️  |  ✔️ | ✔️  | ✔️
 
 Requires
-* [RHS RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
+* [RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 
 ### RHS SAF
 
@@ -151,7 +151,7 @@ Requires
 |Serbia |EAST |    ✔️  |     |  ✔️  | ✔️  | ✔️
 
 Requires
-* [RHS SAF](https://steamcommunity.com/workshop/filedetails/?id=843632231)
+* [RHSSAF](https://steamcommunity.com/workshop/filedetails/?id=843632231)
 
 ### RHS USAF
 
@@ -160,12 +160,12 @@ Requires
 |USMC   |WEST |    ✔️  | ✔️  |  ✔️ | ✔️  |  ✔️
 
 Requires:
-* [RHS USAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
+* [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
 
 ### Task Force Canada
 |Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
 |Canada |WEST |    ✔️  | ✔️  |  ✔️ | ✔️  |  ✔️
 
-* [RHS USAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
+* [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
 * [TFC-Canada](https://steamcommunity.com/sharedfiles/filedetails/?id=1660226023)
