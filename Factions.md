@@ -35,14 +35,15 @@ Requires:
 
 ### Community Factions Project (CFP)
 
-|Faction    |Side |Semi-Arid|Arid |Tropic|Wood |Winter
-|:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
-| AlQaeda   |EAST |    ✔️   |  ✔️  |      |     |
-| Boko Haram|EAST |         |       |  ✔️  |     |
-| Guerrilla |EAST |         |       |  ✔️  |     |
-| Hamas     |EAST |    ✔️   |  ✔️  |      |     |
-| Hezbollah |EAST |    ✔️   |  ✔️  |      |     |
-| Isis      |EAST |    ✔️   |  ✔️  |      |     |
+|Faction       |Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---          |:---:|  :---:  |:---:|:---: |:---:|:---:
+| AlQaeda      |EAST |    ✔️   |  ✔️  |      |     |
+| Boko Haram   |EAST |         |       |  ✔️  |     |
+| Guerrilla    |EAST |         |       |  ✔️  |     |
+| Hamas        |EAST |    ✔️   |  ✔️  |      |     |
+| Hezbollah    |EAST |    ✔️   |  ✔️  |      |     |
+| Isis         |EAST |    ✔️   |  ✔️  |      |     |
+| US Army 1991 |WEST |    ✔️   |  ✔️  |   ✔️   |  ✔️   |
 
 Requires:
 * [CFP](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841)
@@ -51,7 +52,8 @@ Requires:
 
 |Faction                       |Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---                          |:---:|  :---:  |:---:|:---: |:---:|:---:
-| ChDkz                        |EAST |           |     |         | ✔️  | ✔️
+| Czech Republic               |WEST |   ✔️     | ✔️   |   ✔️  | ✔️  | ✔️ 
+| ChDkz                        |EAST |          |     |         | ✔️  | ✔️
 | Chernarus Defense Force (CFD)|WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️ 
 | BAF                          |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️ 
 | Bundeswehr                   |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
@@ -158,4 +160,12 @@ Requires
 |USMC   |WEST |    ✔️  | ✔️  |  ✔️ | ✔️  |  ✔️
 
 Requires:
-* [RHS USMC](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
+* [RHS USAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
+
+### Task Force Canada
+|Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
+|:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
+|Canada |WEST |    ✔️  | ✔️  |  ✔️ | ✔️  |  ✔️
+
+* [RHS USAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
+* [TFC-Canada](https://steamcommunity.com/sharedfiles/filedetails/?id=1660226023)
