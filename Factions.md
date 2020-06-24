@@ -52,9 +52,9 @@ Requires:
 
 |Faction                       |Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---                          |:---:|  :---:  |:---:|:---: |:---:|:---:
-| Czech Republic               |WEST |   ✔️     | ✔️   |   ✔️  | ✔️  | ✔️ 
 | ChDkz                        |EAST |          |     |         | ✔️  | ✔️
 | Chernarus Defense Force (CFD)|WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️ 
+| Czech Republic               |WEST |   ✔️     | ✔️   |   ✔️  | ✔️  | ✔️ 
 | BAF                          |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️ 
 | Bundeswehr                   |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | ION PMC                      |GUER |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
