@@ -167,5 +167,6 @@ Requires:
 |:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
 |Canada |WEST |    ✔️  | ✔️  |  ✔️ | ✔️  |  ✔️
 
+Requires:
 * [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
 * [TFC-Canada](https://steamcommunity.com/sharedfiles/filedetails/?id=1660226023)
