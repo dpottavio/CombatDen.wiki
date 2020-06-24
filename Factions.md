@@ -135,7 +135,7 @@ Requires:
 Requires
 * [RHS GREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
 
-### RHS Russia
+### RHS AFRF
 
 |Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
@@ -153,7 +153,7 @@ Requires
 Requires
 * [RHS SAF](https://steamcommunity.com/workshop/filedetails/?id=843632231)
 
-### RHS USMC
+### RHS USAF
 
 |Faction|Side |Semi-Arid|Arid |Tropic|Wood |Winter
 |:---   |:---:|  :---:  |:---:|:---: |:---:|:---:
