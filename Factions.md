@@ -43,7 +43,7 @@ Requires:
 | Hamas        |EAST |    ✔️   |  ✔️  |      |     |
 | Hezbollah    |EAST |    ✔️   |  ✔️  |      |     |
 | Isis         |EAST |    ✔️   |  ✔️  |      |     |
-| US Army 1991 |WEST |    ✔️   |  ✔️  |   ✔️   |  ✔️   |
+| US Army 1991 |WEST |    ✔️   |  ✔️  |   ✔️   |  ✔️   |  ✔️
 
 Requires:
 * [CFP](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841)
@@ -142,7 +142,7 @@ Requires
 |Russia |EAST |    ✔️  | ✔️  |  ✔️ | ✔️  | ✔️
 
 Requires
-* [RHS Russia](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
+* [RHS RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 
 ### RHS Serbian Armed Forces
 
