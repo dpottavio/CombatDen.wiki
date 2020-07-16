@@ -7,10 +7,10 @@ and [LICENSE.GPL](https://github.com/dpottavio/CombatDen/blob/master/LICENSE.GPL
 files for a complete legal version of this license.
 
 ### What you can do
-* ✅ Use this work for commercial purposes.  This includes running on a monetized server.
 * ✅ Make changes to this work.
 * ✅ Distribute this work, or modified versions of this work.
 * ✅ Combine this work with other works.
+* ✅ Use this work for commercial purposes.  This includes running on a monetized server.
 
 ### What you cannot do
 * ❌ Sub-license this work.  Any version of this work you distribute (including modified versions) must be licensed under the terms of the LGPL **only**.  If you combine this work with other works, this condition only applies to this work. 
