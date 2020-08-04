@@ -42,8 +42,9 @@ Requires:
 | Guerrilla    |EAST |         |       |  ✔️  |     |
 | Hamas        |EAST |    ✔️   |  ✔️  |      |     |
 | Hezbollah    |EAST |    ✔️   |  ✔️  |      |     |
-| Isis         |EAST |    ✔️   |  ✔️  |      |     |
+| ISIS         |EAST |    ✔️   |  ✔️  |      |     |
 | US Army 1991 |WEST |    ✔️   |  ✔️  |   ✔️   |  ✔️   |  ✔️
+| Wagner PMC   |EAST |    ✔️   |  ✔️  |   ✔️   |  ✔️   | ✔️
 
 Requires:
 * [CFP](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841)
@@ -115,7 +116,7 @@ Requires:
 |:---       |:---:|  :---:  |:---:|:---: |:---:|:---:
 | Guerrilla |EAST |    ✔️  |     |  ✔️   |     | 
 | Insurgent |EAST |    ✔️  |     |  ✔️   |     |
-| Isis      |EAST |    ✔️  |  ✔️ |       |     |
+| ISIS      |EAST |    ✔️  |  ✔️ |       |     |
 | Novo      |EAST |         |     |       | ✔️ |✔️
 | Takistan  |EAST |         |  ✔️ |      |     |
 
