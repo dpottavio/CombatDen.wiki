@@ -64,6 +64,7 @@ Requires:
 | Sahrani Royal Army           |GUER|     ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | Takistan                     |EAST |    ✔️    | ✔️   |        |     |
 | Takistan Militia             |EAST |    ✔️    | ✔️   |        |     |
+| US Army                      |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 | USMC                         |WEST |    ✔️    | ✔️   |   ✔️  | ✔️  | ✔️
 
 Requires:
